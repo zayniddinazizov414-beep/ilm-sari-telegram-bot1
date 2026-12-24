@@ -7,7 +7,16 @@ from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 TOKEN = os.getenv("9283013040:AAGU8traYfRt__RztsESzgnPreilqojQzrA")
 bot = telebot.TeleBot(TOKEN)
 
-PHOTO_URL = os.getenv("PHOTO_URL")
+PHOTO_URL = os.getenv("@bot.message_handler(commands=["start"])
+def start(message):
+    with open("logo.png", "rb") as photo:
+        bot.send_photo(
+            message.chat.id,
+            photo,
+            caption=WELCOME_TEXT,
+            parse_mode="HTML",
+            reply_markup=main_keyboard()
+        )")
 
 WELCOME_TEXT = """🎓 <b>ILM SARI | ZAYNIDDIN</b>
 
