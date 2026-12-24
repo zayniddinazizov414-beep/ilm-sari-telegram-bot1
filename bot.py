@@ -5,7 +5,7 @@ import telebot
 from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 
 # BOT TOKEN
-TOKEN = os.getenv("BOT_TOKEN")
+TOKEN = os.getenv("9283013040:AAGU8traYfRt__RztsESzgnPreilqojQzrA")
 
 if not TOKEN:
     raise RuntimeError("BOT_TOKEN sozlanmagan!")
